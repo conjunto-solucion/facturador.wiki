@@ -14,6 +14,6 @@ Para ello, se creará un sitio web y una aplicación Android/iOs donde se podrá
 * Permite exportar los documentos y las estadísticas como PDF, descargarlos o enviar por correo electrónico.
 
 ## Tecnologías:
-Juan Dos Santos: HTML, SCSS, React.js, Ionic.
-Giménez Luis: HTML, SCSS, React.js?, Ionic.
-Marcos López: Java, Spring.
+* Juan Dos Santos: HTML, SCSS, React.js, Ionic.
+* Giménez Luis: HTML, SCSS, React.js?, Ionic.
+* Marcos López: Java, Spring.
