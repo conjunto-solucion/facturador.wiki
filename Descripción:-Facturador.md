@@ -14,5 +14,5 @@ Para ello, se creará un sitio web y una aplicación Android/iOs donde se podrá
 
 ## Tecnologías:
 * Juan Dos Santos: HTML, SCSS, React.js, Ionic.
-* Giménez Luis: HTML, SCSS, React.js?, Ionic.
+* Giménez Luis: HTML, SCSS, React.js, Ionic.
 * Marcos López: Java, Spring.
