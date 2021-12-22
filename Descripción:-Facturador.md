@@ -2,7 +2,7 @@ Programa y sitio web para crear y administrar documentos comerciales y asientos 
 
 ## Idea:
 Es difícil crear y administrar documentos comerciales y asientos contables. Requiere de muchos papeles y realizar cálculos a mano. La mayoría de software contables no están orientados a estudiantes y no tienen un generador de asientos contables.
-Para ello, se creará un sitio web y una aplicación Android/iOs donde se podrán generar documentos comerciales y mantener un libro diario que se actualiza automáticamente, guardándose todo en una cuenta de usuario.
+Como solución, se creará un sitio web y una aplicación Android/iOS donde se podrán generar documentos comerciales y mantener un libro diario que se actualiza automáticamente, guardándose todo en una cuenta de usuario.
 
 ## Requisitos:
 * Permite crear una cuenta de usuario con un número de CUIT, asociarlo a empresas y personalizar nombres, contactos, fotos y preferencias de generación de documentos.
