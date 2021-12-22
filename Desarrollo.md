@@ -1,4 +1,3 @@
-# Desarrollo.
 En esta página se relatan las ocurrencias durante el proceso de desarrollo.
 ### 20-12-2021
 Se diseña a grandes rasgos la interfaz principal con lápiz y papel. Se determina la cantidad de páginas y conexiones:
