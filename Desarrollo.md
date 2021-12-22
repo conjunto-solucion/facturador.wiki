@@ -10,4 +10,4 @@ Se diseña a grandes rasgos la interfaz principal con lápiz y papel. Se determi
 Conexiones: ( index -> signup && start <-> stats || account ).
 
 ### 21-12-2021 && 22-12-2021
-Se diseñan iconos, degradados, destellos y se descargan fuentes para ahorrar tiempo antes del inicio definitivo, el 26.
+Se diseñan iconos, degradados y se descargan fuentes para ahorrar tiempo antes del inicio definitivo, el 26.
