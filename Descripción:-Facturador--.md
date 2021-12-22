@@ -1,4 +1,3 @@
-# Facturador++
 Programa y sitio web para crear y administrar documentos comerciales y asientos contables.
 
 ## Idea:
