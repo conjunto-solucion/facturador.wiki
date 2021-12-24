@@ -1,6 +1,6 @@
 En esta página se relatan las ocurrencias durante el proceso de desarrollo.
 ### 20-12-2021
-Se diseña a grandes rasgos la interfaz principal con lápiz y papel. Se determina la cantidad de páginas y conexiones:
+D: Diseño a grandes rasgos la interfaz principal con lápiz y papel. Determino la cantidad de páginas y conexiones:
 1. index: incio del sitio.
 2. start: inicio del sitio con sesión.
 3. stats: estadísticas de la cuenta y cada empresa.
@@ -10,4 +10,4 @@ Se diseña a grandes rasgos la interfaz principal con lápiz y papel. Se determi
 Conexiones: ( index -> signup && start <-> stats || account ).
 
 ### 21-12-2021 && 22-12-2021
-Se diseñan iconos, degradados y se descargan fuentes para ahorrar tiempo antes del inicio definitivo, el 26.
+D: Creo íconos, degradados y descargo fuentes para ahorrar tiempo antes del inicio definitivo, el 26.
