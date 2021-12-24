@@ -1,7 +1,7 @@
 En esta página se relatan las ocurrencias durante el proceso de desarrollo.
 ### 20-12-2021
 D: Diseño a grandes rasgos la interfaz principal con lápiz y papel. Determino la cantidad de contenedores y conexiones:
-1. /login: incio del sitio.
+1. /: incio del sitio.
 2. /start: inicio del sitio con sesión.
 3. /stats: estadísticas de la cuenta y cada empresa.
 4. /sign-up: crear una cuenta.
