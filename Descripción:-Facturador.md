@@ -15,6 +15,6 @@ Como solución, se creará un sitio web y una aplicación Android/iOS donde se p
 * Permite guardar los datos ingresados en documentos para posteriormente autocompletar los campos.
 
 ## Roles:
-* Juan Dos Santos:  Frontednd (lógica y estructura), coordinación. Usando JSX, React, Ionic.
+* Juan Dos Santos:  Frontend (lógica y estructura), coordinación. Usando JSX, React, Ionic.
 * Luis Giménez: Frontend (estilo y refinamiento). Usando SCSS, JavaScript.
 * Marcos López: Backend usando Java, Spring, MySQL.
