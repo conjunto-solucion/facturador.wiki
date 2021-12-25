@@ -5,14 +5,16 @@ Es difícil crear y administrar documentos comerciales y asientos contables. Req
 Como solución, se creará un sitio web y una aplicación Android/iOS donde se podrán generar documentos comerciales y mantener un libro diario que se actualiza automáticamente, guardándose todo en una cuenta de usuario.
 
 ## Requisitos:
-* Permite crear una cuenta de usuario con un número de CUIT, asociarlo a empresas y personalizar nombres, contactos, fotos y preferencias de generación de documentos.
+* Permite crear una cuenta de usuario con un número de CUIT, asociarlo a puntos de venta y personalizar nombres, contactos, fotos y preferencias de generación de documentos.
 * Permite crear documentos comerciales (órden de compra, remito, factura, cheque, recibo, pagaré, nota de débito, nota de crédito), permitiendo elegir todas las especificaciones a la hora de generarlo.
+* Permite registrar una transacción sin documento de respaldo.
 * Los datos de los documentos se autocompletan en base a los datos y preferencias de la cuenta, incuyendo los colores y el logo.
-* Los documentos generan automáticamente asientos en un libro diario.
+* Los documentos generan automáticamente asientos en un libro diario y un libro mayor.
 * Genera estadísticas en base a los datos guardados.
 * Permite exportar los documentos y las estadísticas como PDF, descargarlos o enviar por correo electrónico.
+* Permite guardar los datos ingresados en documentos para posteriormente autocompletar los campos.
 
 ## Tecnologías:
-* Juan Dos Santos: JSX, SCSS, React.js, Ionic.
-* Giménez Luis: JSX, SCSS, React.js, Ionic.
-* Marcos López: Java, Spring.
+* Juan Dos Santos: JSX, SCSS, React, Ionic.
+* Luis Giménez: SCSS, JavaScript.
+* Marcos López: Java, Spring, MySQL.
