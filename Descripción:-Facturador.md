@@ -14,7 +14,7 @@ Como solución, se creará un sitio web y una aplicación Android/iOS donde se p
 * Permite exportar los documentos y las estadísticas como PDF, descargarlos o enviar por correo electrónico.
 * Permite guardar los datos ingresados en documentos para posteriormente autocompletar los campos.
 
-## Tecnologías:
-* Juan Dos Santos: JSX, SCSS, React, Ionic.
-* Luis Giménez: SCSS, JavaScript.
-* Marcos López: Java, Spring, MySQL.
+## Roles:
+* Juan Dos Santos:  Frontednd (lógica y estructura), coordinación. Usando JSX, React, Ionic.
+* Luis Giménez: Frontend (estilo y refinamiento). Usando SCSS, JavaScript.
+* Marcos López: Backend usando Java, Spring, MySQL.
