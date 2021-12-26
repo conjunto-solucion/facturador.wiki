@@ -12,3 +12,6 @@ Conexiones: ( index -> signup && start <-> stats || account ).
 
 ### 21-12-2021 && 22-12-2021
 D: Creo íconos, degradados y descargo fuentes para ahorrar tiempo antes del inicio definitivo, el 26.
+
+### 25-12-2021
+D: Determino los componentes de React a desarrollar y creo el diagrama de Gantt.
