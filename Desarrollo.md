@@ -1,4 +1,5 @@
 En esta página se relatan las ocurrencias durante el proceso de desarrollo.
+
 ### 20-12-2021
 D: Diseño a grandes rasgos la interfaz principal con lápiz y papel. Determino la cantidad de contenedores y conexiones:
 1. /: incio del sitio.
