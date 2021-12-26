@@ -18,4 +18,4 @@ D: Creo íconos, degradados y descargo fuentes para ahorrar tiempo antes del ini
 D: Determino los componentes de React a desarrollar y creo el diagrama de Gantt.
 
 ### 26-12-2021
-D: Creo los dos primeros componentes y organizo la carpeta del proyecto
+D: Implemento los primeros componentes y organizo la carpeta del proyecto
