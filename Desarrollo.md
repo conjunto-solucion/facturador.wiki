@@ -19,3 +19,9 @@ D: Determino los componentes de React a desarrollar y creo el diagrama de Gantt.
 
 ### 26-12-2021
 D: Implemento los primeros componentes y organizo la carpeta del proyecto
+
+### 11-01.2022
+D: Termino la estructura de la página de inicio, implemento la funcionalidad de login (sin back-end). Migro todo el proyecto a typescript.
+
+### 12-01.2022
+D: Comienzo a elaborar la estructura de funcionalidades de la página principal.
