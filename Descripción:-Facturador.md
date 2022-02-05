@@ -15,6 +15,6 @@ Como solución, se creará un sitio web y una aplicación Android/iOS donde se p
 * Permite tener usuarios socios y grupos de usuarios a los cuales enviar documentos.
 
 ## Roles:
-* Juan Dos Santos:  Lógica y estructura del front-end, determinar características y coordinar el proyecto. Tecnologías principales: React-Typescript, Ionic, SCSS.
+* Juan Dos Santos:  Lógica y estructura del front-end, determinar características y coordinar el proyecto. Tecnologías: React-Typescript, Ionic, SCSS.
 * Luis Giménez: Estética del front-end, usando SCSS.
-* Marcos López: Base de datos y servicos.
+* Marcos López: Base de datos y servicos. Teconologías: Java, Spring, MySQL.
