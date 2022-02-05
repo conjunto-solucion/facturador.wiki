@@ -10,10 +10,10 @@ El diseño es minimalista, con mucho espacio vacío y colores planos. Prioriza e
 # **Componentes**
 
 ## *Página principal* / `<Home />`
-* Es una sección sólo accesible sin haber iniciado sesión. Muestra un título y subtítulo, una forma rápida de iniciar sesión, y secciones que presentan características de la página web y la aplicación móvil para captar la atención. 
+Es una sección sólo accesible sin haber iniciado sesión. Muestra un título y subtítulo, una forma rápida de iniciar sesión, y secciones que presentan características de la página web y la aplicación móvil para captar la atención. 
 
 ## *Crear una cuenta* /signup `<SignUp />`
-* Es un formulario que pide ingresar datos de una cuenta principal y el comercio. Los datos, como máximo, son:
+Es un formulario que pide ingresar datos de una cuenta principal y el comercio. Los datos, como máximo, son:
 ```
 account {
   user: {
