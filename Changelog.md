@@ -32,5 +32,6 @@
 ### 0.9
 * Agrupar a varios puntos de venta bajo un nombre. Las operaciones se pueden enviar simultáneamente a todos los integrantes.
 * Agregar y eliminar integrantes de grupos.
-### 1.0
 * Es posible agregar puntos de venta de terceros no registrados en la aplicación, y realizar operaciones con los mismos. Está permitido recibir y enviar documentos y valores a/de estos puntos de venta.
+### 1.0
+* Aplicación local adaptada a Android/iOS.
