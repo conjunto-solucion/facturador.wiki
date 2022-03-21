@@ -4,10 +4,10 @@
 * Sistema de inicio de sesión.
 * Autenticación automática de tokens.
 * Carga de avatar de usuario.
-# En desarrollo.
 ### 0.2
 * Visualizar información de la cuenta y editar datos.
 * Eliminar la cuenta.
+# En desarrollo.
 ### 0.3
 * Creación de puntos de venta.
 * Visualización de puntos de venta existentes.
