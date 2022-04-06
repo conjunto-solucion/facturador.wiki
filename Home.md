@@ -16,5 +16,4 @@ Como solución, se creará un sitio web y una aplicación Android/iOS donde se p
 
 ## Roles:
 * Juan Dos Santos:  Lógica y estructura del front-end, determinar características y coordinar el proyecto. Tecnologías: React-Typescript, Ionic, SCSS.
-* Luis Giménez: Estética del front-end, usando SCSS.
 * Marcos López: Base de datos y servicos. Teconologías: Java, Spring, MySQL.
