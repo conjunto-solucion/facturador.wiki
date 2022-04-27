@@ -1,12 +1,14 @@
 Aplicación para crear y administrar documentos comerciales y asientos contables.
 
-## Idea:
+## Problemática.
 Es difícil crear y administrar documentos comerciales y asientos contables. Requiere de muchos papeles y realizar cálculos a mano. La mayoría de software contables no están orientados a estudiantes y no tienen un generador de asientos contables.
-Como solución, se creará un sitio web y una aplicación Android/iOS donde se podrán generar documentos comerciales y mantener un libro diario que se actualiza automáticamente, guardándose todo en una cuenta de usuario, y mostrando reportes con estadísticas.
+
+## Solución.
+Un sitio web y una aplicación Android/iOS donde se podrán generar documentos comerciales y mantener un libro diario que se actualiza automáticamente, guardándose todo en una cuenta de usuario, y mostrando reportes con estadísticas.
 
 ## Roles:
-* Juan Dos Santos:  front-end, determinar características y coordinar el proyecto. Tecnologías: React, Typescript, SCSS, Kendo, Ionic.
-* Marcos López: back-end: Base de datos y servicos. Teconologías: Java, Maven, Spring, MySQL.
+* Juan Dos Santos:  front-end, determinar características y coordinar el proyecto. Crear y editar imágenes e íconos. Tecnologías: React, Typescript, SCSS, Kendo, Ionic.
+* Marcos López: back-end: Base de datos y servicios. Teconologías: Java, Maven, Spring, MySQL.
 
 ## Requerimientos:
 * Permite crear una cuenta de usuario, editarla y eliminarla.
